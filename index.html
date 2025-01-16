@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style2.css" />
+    <title>My Weather App</title>
+  </head>
+  <body>
+    <div class="container">
+      <input class="city-input" placeholder="Write the name of city" />
+      <button class="button-serch" onclick="buttonClick ()">
+        <img
+          class="serch-icon"
+          src="https://www.svgrepo.com/show/488200/find.svg"
+        />
+      </button>
+
+      <div class="container-weather-elements"> 
+
+      <h2 class="city-name">The Weather:</h2>
+      
+      <p class="temperature">0°C</p>
+      
+      <div class="container-icon-weather">
+        <img src="https://openweathermap.org/img/wn/04n.png" class="iconeofweather" />
+        <p class="icone-text"></p>
+      </div>
+
+      <p class="humidity">Humidity: 0%</p>
+    </div>
+    <script src="./script2.js"></script>
+  </body>
+</html>
