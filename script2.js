@@ -16,16 +16,15 @@ function displayData(data) {
   document.querySelector(".humidity").innerHTML =
     "Humidity: " + data.main.humidity + "%";
 
-  document.querySelector(
-    ".iconeofweather"
-  ).src = `https://openweathermap.org/img/wn/${data.weather[0].icon}.png`;
+  document.querySelector(".iconeofweather").src =
+    `https://openweathermap.org/img/wn/${data.weather[0].icon}.png`;
 }
 
 async function lookForCity(city) {
   try {
     // Fetch weather data
     const response = await fetch(
-      `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${key}&units=metric`
+      `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${key}&units=metric`,
     );
     const data = await response.json();
 
@@ -60,3 +59,15 @@ function buttonClick() {
     weatherIcon.style.opacity = 1;
   }, 10);
 }
+function searchresult() {
+  console.log("searching");
+  //find the result
+}
+
+$(function () {
+  $("#search-form").on("submit", function (e) {
+    e.preventDefault();
+
+    buttonClick();
+  });
+});

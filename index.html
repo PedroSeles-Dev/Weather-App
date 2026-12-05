@@ -6,16 +6,22 @@
     <link rel="stylesheet" href="./style2.css" />
     <title>My Weather App</title>
   </head>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
   <body>
     <div class="container">
-      <input class="city-input" placeholder="Write the name of city" />
-      <button class="button-serch" onclick="buttonClick ()">
-        <img
-          class="serch-icon"
-          src="https://www.svgrepo.com/show/488200/find.svg"
-        />
-      </button>
-
+     <form id="search-form">
+  <input
+    class="city-input"
+    placeholder="Write the name of city"
+    id="search-input"
+  />
+  <button type="submit" id="button-search">
+    <img
+      class="serch-icon"
+      src="https://www.svgrepo.com/show/488200/find.svg"
+    />
+  </button>
+</form>
       <div class="container-weather-elements"> 
 
       <h2 class="city-name">The Weather:</h2>
